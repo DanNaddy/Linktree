@@ -1,76 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nineetiestudio | Links</title>
     <meta name="description" content="Connect with Nineetiestudio. Official links, portfolio, and contact.">
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <div class="background-animation"></div>
-    
-    <main class="container">
-        <!-- Profile Header -->
-        <header class="profile-header">
-            <div class="profile-image-container">
-                <!-- Placeholder for Logo - Replaced with text for now if image missing, or use a gen placeholder -->
-                <div class="profile-placeholder">
-                    <span>N</span>
+    <div class="background-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="bento-container">
+        <!-- Profile Card (Span 2 columns) -->
+        <div class="bento-card profile-card" data-glow>
+            <div class="profile-content">
+                <div class="profile-image-container">
+                    <img src="logo.png" alt="Nineetiestudio Logo" class="profile-image">
                 </div>
-                <!-- <img src="logo.png" alt="Nineetiestudio Logo" class="profile-image"> -->
+                <h1 class="profile-title">@Nineetiestudio</h1>
+                <p class="profile-bio">Luxury Visuals & Creative Solutions</p>
+                <div class="status-badge"><span class="dot"></span> Available for Work</div>
             </div>
-            
-            <h1 class="profile-title">@Nineetiestudio</h1>
-            <p class="profile-bio">Luxury Visuals & Creative Solutions</p>
-        </header>
-
-        <!-- Links Section -->
-        <div class="links-container">
-            <a href="#" class="link-card" data-index="0">
-                <div class="icon-wrapper"><i class="fa-solid fa-globe"></i></div>
-                <span class="link-text">Official Website</span>
-                <div class="share-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
-            </a>
-
-            <a href="https://wa.me/6281296986113" class="link-card" data-index="1" target="_blank">
-                <div class="icon-wrapper"><i class="fa-brands fa-whatsapp"></i></div>
-                <span class="link-text">WhatsApp Us</span>
-            </a>
-
-            <a href="#" class="link-card" data-index="2">
-                <div class="icon-wrapper"><i class="fa-solid fa-camera-retro"></i></div>
-                <span class="link-text">Our Gallery</span>
-            </a>
-
-            <a href="#" class="link-card" data-index="3">
-                <div class="icon-wrapper"><i class="fa-solid fa-bell-concierge"></i></div>
-                <span class="link-text">Services</span>
-            </a>
         </div>
 
-        <!-- Social Icons -->
-        <div class="socials-container">
-            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#" class="social-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-            <a href="mailto:contact@nineetiestudio.com" class="social-link" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
-        </div>
+        <!-- Official Website (Large Card) -->
+        <a href="https://dannaddy.github.io/Web-Nineties-Studio/" class="bento-card link-card large" data-glow
+            target="_blank">
+            <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+            <div class="card-content">
+                <h3>Official Website</h3>
+                <p>Explore our full portfolio</p>
+            </div>
+            <div class="arrow-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+        </a>
 
-        <!-- Footer -->
+        <!-- WhatsApp (Square Card) -->
+        <a href="https://wa.me/6281296986113?text=Hallo%20Kak%2C%20Saya%20tertarik%20untuk%20menggunakan%20Jasa%20Fotografer%20%26%20Videografernya%2C%20apakah%20boleh%20minta%20Price%20list%20nya%3F%20"
+            class="bento-card link-card square social-card whatsapp" data-glow target="_blank">
+            <div class="bg-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="card-content">
+                <h3>WhatsApp</h3>
+                <span class="social-badge">Chat Us</span>
+            </div>
+        </a>
+
+        <!-- Instagram (Square Card) -->
+        <a href="https://www.instagram.com/nineetiestudio/" class="bento-card link-card square social-card instagram"
+            data-glow target="_blank">
+            <div class="bg-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div class="card-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div class="card-content">
+                <h3>Instagram</h3>
+                <span class="social-badge">Follow</span>
+            </div>
+        </a>
+
+
+
+        <!-- Gallery (Medium Card) -->
+        <a href="#" class="bento-card link-card medium" data-glow>
+            <div class="card-icon"><i class="fa-solid fa-camera-retro"></i></div>
+            <div class="card-content">
+                <h3>Our Gallery</h3>
+                <p>Curated shots</p>
+            </div>
+        </a>
+
+        <!-- Email / Contact (Wide Card) -->
+        <a href="mailto:contact@nineetiestudio.com" class="bento-card link-card wide" data-glow>
+            <div class="card-content-row">
+                <div class="card-icon"><i class="fa-regular fa-envelope"></i></div>
+                <h3>Get in Touch</h3>
+            </div>
+        </a>
+
         <footer class="footer">
-            <p>&copy; 2024 Nineetiestudio. All Rights Reserved.</p>
+            <p>&copy; 2024 Nineetiestudio.</p>
         </footer>
     </main>
 
     <script src="script.js"></script>
 </body>
+
 </html>
